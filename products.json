@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Charcoal Sofa",
+    "price": "$800",
+    "description": "A sleek, modern sofa for any living room.",
+    "image": "images/sofa.jpeg"
+  },
+  {
+    "name": "Matte Kitchen Island",
+    "price": "$1200",
+    "description": "A stylish centerpiece for your kitchen.",
+    "image": "images/kitchen-island.jpeg"
+  },
+  {
+    "name": "Luxury Queen Bed",
+    "price": "$950",
+    "description": "Comfort meets style in this queen bed.",
+    "image": "images/bed.jpeg"
+  }
+]

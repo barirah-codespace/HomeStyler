@@ -1,0 +1,17 @@
+[
+  { 
+    "name": "Modern Living Room", 
+    "price": "$1200", 
+    "image": "images/living-room.jpeg" 
+  },
+  { 
+    "name": "Minimal Kitchen", 
+    "price": "$900", 
+    "image": "images/kitchen.jpeg" 
+  },
+  { 
+    "name": "Luxury Bedroom", 
+    "price": "$1500", 
+    "image": "images/bedroom.jpeg" 
+  }
+]
